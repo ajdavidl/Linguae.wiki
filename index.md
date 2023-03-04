@@ -3,19 +3,19 @@
 Personal package to explore languages and learn about them.
 
 
-* [Linguae](modules.md)
+* [Linguae](https://github.com/ajdavidl/Linguae/wiki/modules)
 
 
-    * [examples module](examples.md)
+    * [examples module](https://github.com/ajdavidl/Linguae/wiki/examples)
 
 
-    * [linguae package](linguae.md)
+    * [linguae package](https://github.com/ajdavidl/Linguae/wiki/linguae)
 
 
 # Indices and tables
 
 
-* [Index](genindex.md)
+* [Index](https://github.com/ajdavidl/Linguae/wiki/genindex)
 
 
 * [Module Index](py-modindex.md)
