@@ -25,6 +25,18 @@
             * [Module contents](linguae.audioSamples.md#module-linguae.audioSamples)
 
 
+        * [linguae.chatbot package](linguae.chatbot.md)
+
+
+            * [Submodules](linguae.chatbot.md#submodules)
+
+
+            * [linguae.chatbot.chatbot module](linguae.chatbot.md#module-linguae.chatbot.chatbot)
+
+
+            * [Module contents](linguae.chatbot.md#module-linguae.chatbot)
+
+
         * [linguae.conceptnet package](linguae.conceptnet.md)
 
 

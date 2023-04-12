@@ -1,21 +1,21 @@
 # Welcome to Linguae’s documentation!
 
-Personal package to explore languages and learn about them.
+Python package to explore natural languages.
 
 
-* [Linguae](https://github.com/ajdavidl/Linguae/wiki/modules)
+* [Linguae](modules.md)
 
 
-    * [examples module](https://github.com/ajdavidl/Linguae/wiki/examples)
+    * [examples module](examples.md)
 
 
-    * [linguae package](https://github.com/ajdavidl/Linguae/wiki/linguae)
+    * [linguae package](linguae.md)
 
 
 # Indices and tables
 
 
-* [Index](https://github.com/ajdavidl/Linguae/wiki/genindex)
+* [Index](genindex.md)
 
 
 * [Module Index](py-modindex.md)

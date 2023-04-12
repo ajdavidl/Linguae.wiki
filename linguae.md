@@ -18,6 +18,24 @@
     * [Module contents](linguae.audioSamples.md#module-linguae.audioSamples)
 
 
+* [linguae.chatbot package](linguae.chatbot.md)
+
+
+    * [Submodules](linguae.chatbot.md#submodules)
+
+
+    * [linguae.chatbot.chatbot module](linguae.chatbot.md#module-linguae.chatbot.chatbot)
+
+
+        * [`chatbot()`](linguae.chatbot.md#linguae.chatbot.chatbot.chatbot)
+
+
+        * [`dialoGPT()`](linguae.chatbot.md#linguae.chatbot.chatbot.dialoGPT)
+
+
+    * [Module contents](linguae.chatbot.md#module-linguae.chatbot)
+
+
 * [linguae.conceptnet package](linguae.conceptnet.md)
 
 
@@ -114,6 +132,9 @@
         * [`fillMaskXLMRoberta()`](linguae.fillMask.md#linguae.fillMask.fillMask.fillMaskXLMRoberta)
 
 
+        * [`loadBert()`](linguae.fillMask.md#linguae.fillMask.fillMask.loadBert)
+
+
         * [`loadBertEnglish()`](linguae.fillMask.md#linguae.fillMask.fillMask.loadBertEnglish)
 
 
@@ -175,6 +196,9 @@
 
 
             * [`English.deleteGPTEnglishModel()`](linguae.languages.md#linguae.languages.english.English.deleteGPTEnglishModel)
+
+
+            * [`English.dialoGPT()`](linguae.languages.md#linguae.languages.english.English.dialoGPT)
 
 
             * [`English.dictionary_com()`](linguae.languages.md#linguae.languages.english.English.dictionary_com)
@@ -288,6 +312,9 @@
             * [`Language.audio()`](linguae.languages.md#linguae.languages.language.Language.audio)
 
 
+            * [`Language.chatbot()`](linguae.languages.md#linguae.languages.language.Language.chatbot)
+
+
             * [`Language.conceptnet()`](linguae.languages.md#linguae.languages.language.Language.conceptnet)
 
 
@@ -300,10 +327,16 @@
             * [`Language.dbpediaEntityLink()`](linguae.languages.md#linguae.languages.language.Language.dbpediaEntityLink)
 
 
+            * [`Language.deleteBert()`](linguae.languages.md#linguae.languages.language.Language.deleteBert)
+
+
             * [`Language.deleteBertMultilingual()`](linguae.languages.md#linguae.languages.language.Language.deleteBertMultilingual)
 
 
             * [`Language.deleteBloomModel()`](linguae.languages.md#linguae.languages.language.Language.deleteBloomModel)
+
+
+            * [`Language.deleteGPTModel()`](linguae.languages.md#linguae.languages.language.Language.deleteGPTModel)
 
 
             * [`Language.deleteMGPTModel()`](linguae.languages.md#linguae.languages.language.Language.deleteMGPTModel)
@@ -327,6 +360,12 @@
             * [`Language.encodeSentences()`](linguae.languages.md#linguae.languages.language.Language.encodeSentences)
 
 
+            * [`Language.fillMaskBert()`](linguae.languages.md#linguae.languages.language.Language.fillMaskBert)
+
+
+            * [`Language.fillMaskBertMultilingual()`](linguae.languages.md#linguae.languages.language.Language.fillMaskBertMultilingual)
+
+
             * [`Language.fillMaskXLMRoberta()`](linguae.languages.md#linguae.languages.language.Language.fillMaskXLMRoberta)
 
 
@@ -334,6 +373,12 @@
 
 
             * [`Language.generateTextBloom()`](linguae.languages.md#linguae.languages.language.Language.generateTextBloom)
+
+
+            * [`Language.generateTextGPT()`](linguae.languages.md#linguae.languages.language.Language.generateTextGPT)
+
+
+            * [`Language.generateTextGPTMultilingual()`](linguae.languages.md#linguae.languages.language.Language.generateTextGPTMultilingual)
 
 
             * [`Language.generateTextMGPT()`](linguae.languages.md#linguae.languages.language.Language.generateTextMGPT)
@@ -478,6 +523,9 @@
 
 
             * [`Spanish.deleteGPTSpanishModel()`](linguae.languages.md#linguae.languages.spanish.Spanish.deleteGPTSpanishModel)
+
+
+            * [`Spanish.dialoGPT()`](linguae.languages.md#linguae.languages.spanish.Spanish.dialoGPT)
 
 
             * [`Spanish.dlerae()`](linguae.languages.md#linguae.languages.spanish.Spanish.dlerae)
@@ -669,6 +717,9 @@
         * [`loadBloom()`](linguae.textGeneration.md#linguae.textGeneration.textGeneration.loadBloom)
 
 
+        * [`loadGPT()`](linguae.textGeneration.md#linguae.textGeneration.textGeneration.loadGPT)
+
+
         * [`loadGPTEnglish()`](linguae.textGeneration.md#linguae.textGeneration.textGeneration.loadGPTEnglish)
 
 
@@ -785,4 +836,4 @@
 
 ## Module contents
 
-Personal package to explore languages and learn about them.
+Python package to explore natural languages.
