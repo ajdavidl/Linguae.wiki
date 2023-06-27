@@ -160,6 +160,18 @@
             * [Module contents](linguae.news.md#module-linguae.news)
 
 
+        * [linguae.numspell package](linguae.numspell.md)
+
+
+            * [Submodules](linguae.numspell.md#submodules)
+
+
+            * [linguae.numspell.numspell module](linguae.numspell.md#module-linguae.numspell.numspell)
+
+
+            * [Module contents](linguae.numspell.md#module-linguae.numspell)
+
+
         * [linguae.parsing package](linguae.parsing.md)
 
 
@@ -170,6 +182,18 @@
 
 
             * [Module contents](linguae.parsing.md#module-linguae.parsing)
+
+
+        * [linguae.report package](linguae.report.md)
+
+
+            * [Submodules](linguae.report.md#submodules)
+
+
+            * [linguae.report.report module](linguae.report.md#module-linguae.report.report)
+
+
+            * [Module contents](linguae.report.md#module-linguae.report)
 
 
         * [linguae.sentenceVector package](linguae.sentenceVector.md)
@@ -194,6 +218,18 @@
 
 
             * [Module contents](linguae.sentiment.md#module-linguae.sentiment)
+
+
+        * [linguae.spellChecker package](linguae.spellChecker.md)
+
+
+            * [Submodules](linguae.spellChecker.md#submodules)
+
+
+            * [linguae.spellChecker.spellChecker module](linguae.spellChecker.md#module-linguae.spellChecker.spellChecker)
+
+
+            * [Module contents](linguae.spellChecker.md#module-linguae.spellChecker)
 
 
         * [linguae.stemming package](linguae.stemming.md)
@@ -230,6 +266,18 @@
 
 
             * [Module contents](linguae.tatoeba.md#module-linguae.tatoeba)
+
+
+        * [linguae.text2speech package](linguae.text2speech.md)
+
+
+            * [Submodules](linguae.text2speech.md#submodules)
+
+
+            * [linguae.text2speech.text2speech module](linguae.text2speech.md#module-linguae.text2speech.text2speech)
+
+
+            * [Module contents](linguae.text2speech.md#module-linguae.text2speech)
 
 
         * [linguae.textGeneration package](linguae.textGeneration.md)

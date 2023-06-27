@@ -48,6 +48,9 @@
         * [`conceptnetQuery()`](linguae.conceptnet.md#linguae.conceptnet.conceptnet.conceptnetQuery)
 
 
+        * [`conceptnetSite()`](linguae.conceptnet.md#linguae.conceptnet.conceptnet.conceptnetSite)
+
+
     * [Module contents](linguae.conceptnet.md#module-linguae.conceptnet)
 
 
@@ -103,6 +106,9 @@
 
 
         * [`thesaurus()`](linguae.dictionary.md#linguae.dictionary.dictionaries.thesaurus)
+
+
+        * [`wikwik()`](linguae.dictionary.md#linguae.dictionary.dictionaries.wikwik)
 
 
         * [`wordReference()`](linguae.dictionary.md#linguae.dictionary.dictionaries.wordReference)
@@ -318,6 +324,9 @@
             * [`Language.conceptnet()`](linguae.languages.md#linguae.languages.language.Language.conceptnet)
 
 
+            * [`Language.conceptnetSite()`](linguae.languages.md#linguae.languages.language.Language.conceptnetSite)
+
+
             * [`Language.concordance()`](linguae.languages.md#linguae.languages.language.Language.concordance)
 
 
@@ -417,6 +426,9 @@
             * [`Language.nerSpacy()`](linguae.languages.md#linguae.languages.language.Language.nerSpacy)
 
 
+            * [`Language.num2words()`](linguae.languages.md#linguae.languages.language.Language.num2words)
+
+
             * [`Language.parse()`](linguae.languages.md#linguae.languages.language.Language.parse)
 
 
@@ -430,6 +442,9 @@
 
 
             * [`Language.similarWords()`](linguae.languages.md#linguae.languages.language.Language.similarWords)
+
+
+            * [`Language.stem()`](linguae.languages.md#linguae.languages.language.Language.stem)
 
 
             * [`Language.syllables()`](linguae.languages.md#linguae.languages.language.Language.syllables)
@@ -450,6 +465,9 @@
             * [`Language.trimTatoebaList()`](linguae.languages.md#linguae.languages.language.Language.trimTatoebaList)
 
 
+            * [`Language.tts()`](linguae.languages.md#linguae.languages.language.Language.tts)
+
+
             * [`Language.verbix()`](linguae.languages.md#linguae.languages.language.Language.verbix)
 
 
@@ -460,6 +478,9 @@
 
 
             * [`Language.wiktionaryEnglish()`](linguae.languages.md#linguae.languages.language.Language.wiktionaryEnglish)
+
+
+            * [`Language.wikwik()`](linguae.languages.md#linguae.languages.language.Language.wikwik)
 
 
             * [`Language.wordFreq()`](linguae.languages.md#linguae.languages.language.Language.wordFreq)
@@ -585,6 +606,21 @@
     * [Module contents](linguae.news.md#module-linguae.news)
 
 
+* [linguae.numspell package](linguae.numspell.md)
+
+
+    * [Submodules](linguae.numspell.md#submodules)
+
+
+    * [linguae.numspell.numspell module](linguae.numspell.md#module-linguae.numspell.numspell)
+
+
+        * [`num2words()`](linguae.numspell.md#linguae.numspell.numspell.num2words)
+
+
+    * [Module contents](linguae.numspell.md#module-linguae.numspell)
+
+
 * [linguae.parsing package](linguae.parsing.md)
 
 
@@ -604,6 +640,24 @@
 
 
     * [Module contents](linguae.parsing.md#module-linguae.parsing)
+
+
+* [linguae.report package](linguae.report.md)
+
+
+    * [Submodules](linguae.report.md#submodules)
+
+
+    * [linguae.report.report module](linguae.report.md#module-linguae.report.report)
+
+
+        * [`sentenceReport()`](linguae.report.md#linguae.report.report.sentenceReport)
+
+
+        * [`wordReport()`](linguae.report.md#linguae.report.report.wordReport)
+
+
+    * [Module contents](linguae.report.md#module-linguae.report)
 
 
 * [linguae.sentenceVector package](linguae.sentenceVector.md)
@@ -646,6 +700,21 @@
 
 
     * [Module contents](linguae.sentiment.md#module-linguae.sentiment)
+
+
+* [linguae.spellChecker package](linguae.spellChecker.md)
+
+
+    * [Submodules](linguae.spellChecker.md#submodules)
+
+
+    * [linguae.spellChecker.spellChecker module](linguae.spellChecker.md#module-linguae.spellChecker.spellChecker)
+
+
+        * [`spellchecker()`](linguae.spellChecker.md#linguae.spellChecker.spellChecker.spellchecker)
+
+
+    * [Module contents](linguae.spellChecker.md#module-linguae.spellChecker)
 
 
 * [linguae.stemming package](linguae.stemming.md)
@@ -700,6 +769,21 @@
 
 
     * [Module contents](linguae.tatoeba.md#module-linguae.tatoeba)
+
+
+* [linguae.text2speech package](linguae.text2speech.md)
+
+
+    * [Submodules](linguae.text2speech.md#submodules)
+
+
+    * [linguae.text2speech.text2speech module](linguae.text2speech.md#module-linguae.text2speech.text2speech)
+
+
+        * [`tts()`](linguae.text2speech.md#linguae.text2speech.text2speech.tts)
+
+
+    * [Module contents](linguae.text2speech.md#module-linguae.text2speech)
 
 
 * [linguae.textGeneration package](linguae.textGeneration.md)
@@ -760,6 +844,9 @@
 
 
         * [`googleTranslate()`](linguae.translation.md#linguae.translation.translate.googleTranslate)
+
+
+        * [`transformerTranslation()`](linguae.translation.md#linguae.translation.translate.transformerTranslation)
 
 
         * [`translate()`](linguae.translation.md#linguae.translation.translate.translate)
