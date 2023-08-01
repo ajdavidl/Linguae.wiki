@@ -51,6 +51,12 @@
         * [`conceptnetSite()`](linguae.conceptnet.md#linguae.conceptnet.conceptnet.conceptnetSite)
 
 
+        * [`loadConceptnetNumberbatch()`](linguae.conceptnet.md#linguae.conceptnet.conceptnet.loadConceptnetNumberbatch)
+
+
+        * [`similarConcepts()`](linguae.conceptnet.md#linguae.conceptnet.conceptnet.similarConcepts)
+
+
     * [Module contents](linguae.conceptnet.md#module-linguae.conceptnet)
 
 
@@ -294,6 +300,9 @@
             * [`Language.Bloom`](linguae.languages.md#linguae.languages.language.Language.Bloom)
 
 
+            * [`Language.GPT`](linguae.languages.md#linguae.languages.language.Language.GPT)
+
+
             * [`Language.mGPT`](linguae.languages.md#linguae.languages.language.Language.mGPT)
 
 
@@ -313,6 +322,12 @@
 
 
             * [`Language.tatoebaTensorsEmbeddings`](linguae.languages.md#linguae.languages.language.Language.tatoebaTensorsEmbeddings)
+
+
+            * [`Language.LLM`](linguae.languages.md#linguae.languages.language.Language.LLM)
+
+
+            * [`Language.ConceptnetNumberbatch`](linguae.languages.md#linguae.languages.language.Language.ConceptnetNumberbatch)
 
 
             * [`Language.audio()`](linguae.languages.md#linguae.languages.language.Language.audio)
@@ -345,7 +360,13 @@
             * [`Language.deleteBloomModel()`](linguae.languages.md#linguae.languages.language.Language.deleteBloomModel)
 
 
+            * [`Language.deleteConceptnetNumberbatch()`](linguae.languages.md#linguae.languages.language.Language.deleteConceptnetNumberbatch)
+
+
             * [`Language.deleteGPTModel()`](linguae.languages.md#linguae.languages.language.Language.deleteGPTModel)
+
+
+            * [`Language.deleteLLM()`](linguae.languages.md#linguae.languages.language.Language.deleteLLM)
 
 
             * [`Language.deleteMGPTModel()`](linguae.languages.md#linguae.languages.language.Language.deleteMGPTModel)
@@ -417,6 +438,24 @@
             * [`Language.lingueeTo()`](linguae.languages.md#linguae.languages.language.Language.lingueeTo)
 
 
+            * [`Language.llmChat()`](linguae.languages.md#linguae.languages.language.Language.llmChat)
+
+
+            * [`Language.llmDefinitions()`](linguae.languages.md#linguae.languages.language.Language.llmDefinitions)
+
+
+            * [`Language.llmStory()`](linguae.languages.md#linguae.languages.language.Language.llmStory)
+
+
+            * [`Language.loadBark()`](linguae.languages.md#linguae.languages.language.Language.loadBark)
+
+
+            * [`Language.loadConceptnetNumberbatch()`](linguae.languages.md#linguae.languages.language.Language.loadConceptnetNumberbatch)
+
+
+            * [`Language.loadLLM()`](linguae.languages.md#linguae.languages.language.Language.loadLLM)
+
+
             * [`Language.loadTatoebaList()`](linguae.languages.md#linguae.languages.language.Language.loadTatoebaList)
 
 
@@ -432,10 +471,16 @@
             * [`Language.parse()`](linguae.languages.md#linguae.languages.language.Language.parse)
 
 
+            * [`Language.playBark()`](linguae.languages.md#linguae.languages.language.Language.playBark)
+
+
             * [`Language.ponsFrom()`](linguae.languages.md#linguae.languages.language.Language.ponsFrom)
 
 
             * [`Language.ponsTo()`](linguae.languages.md#linguae.languages.language.Language.ponsTo)
+
+
+            * [`Language.similarConcepts()`](linguae.languages.md#linguae.languages.language.Language.similarConcepts)
 
 
             * [`Language.similarSentences()`](linguae.languages.md#linguae.languages.language.Language.similarSentences)
@@ -565,6 +610,30 @@
 
 
     * [Module contents](linguae.languages.md#module-linguae.languages)
+
+
+* [linguae.LLM package](linguae.LLM.md)
+
+
+    * [Submodules](linguae.LLM.md#submodules)
+
+
+    * [linguae.LLM.LLM module](linguae.LLM.md#module-linguae.LLM.LLM)
+
+
+        * [`llmChat()`](linguae.LLM.md#linguae.LLM.LLM.llmChat)
+
+
+        * [`llmDefinitions()`](linguae.LLM.md#linguae.LLM.LLM.llmDefinitions)
+
+
+        * [`llmStory()`](linguae.LLM.md#linguae.LLM.LLM.llmStory)
+
+
+        * [`loadLLM()`](linguae.LLM.md#linguae.LLM.LLM.loadLLM)
+
+
+    * [Module contents](linguae.LLM.md#module-linguae.LLM)
 
 
 * [linguae.ner package](linguae.ner.md)
@@ -778,6 +847,12 @@
 
 
     * [linguae.text2speech.text2speech module](linguae.text2speech.md#module-linguae.text2speech.text2speech)
+
+
+        * [`loadBark()`](linguae.text2speech.md#linguae.text2speech.text2speech.loadBark)
+
+
+        * [`playBark()`](linguae.text2speech.md#linguae.text2speech.text2speech.playBark)
 
 
         * [`tts()`](linguae.text2speech.md#linguae.text2speech.text2speech.tts)

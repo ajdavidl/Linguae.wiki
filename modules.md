@@ -136,6 +136,18 @@
             * [Module contents](linguae.languages.md#module-linguae.languages)
 
 
+        * [linguae.LLM package](linguae.LLM.md)
+
+
+            * [Submodules](linguae.LLM.md#submodules)
+
+
+            * [linguae.LLM.LLM module](linguae.LLM.md#module-linguae.LLM.LLM)
+
+
+            * [Module contents](linguae.LLM.md#module-linguae.LLM)
+
+
         * [linguae.ner package](linguae.ner.md)
 
 
