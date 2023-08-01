@@ -61,6 +61,102 @@ Concepts related to idioma:
 5) idioma (pt) Synonym língua (pt)
 ```
 
+
+### linguae.conceptnet.conceptnet.conceptnetSite(language, word)
+Open browser and query the Conceptnet site.
+
+
+* **Parameters**
+
+    
+    * **language** (*str*) – Language of the word.
+    examples: ‘en’, ‘es’, ‘fr’, ‘it’, ‘de’, ‘pt, ‘nl’
+
+
+    * **word** (*str*) – word
+
+
+### Examples
+
+```python
+>>> linguae.wikwik('en','language')
+https://en.wikwik.org/language
+>>> linguae.wikwik('es','idioma')
+https://es.wikwik.org/idioma
+```
+
+
+### linguae.conceptnet.conceptnet.loadConceptnetNumberbatch()
+Load word vectors from the Conceptnet Numberbatch.
+
+It uses the Conceptnet word embeddings and gensim KeyedVectors model.
+
+
+* **Returns**
+
+    A gensim model with the word vectors loaded.
+
+
+
+* **Return type**
+
+    gensim KeyedVectors model
+
+
+### Examples
+
+```python
+>>> numberbatch = linguae.loadConceptnetNumberbatch()
+```
+
+
+### linguae.conceptnet.conceptnet.similarConcepts(conceptnetVectors, language, word, topn=20)
+Get similar words with Conceptnet Numberbatch word embeddings.
+
+It receives the loaded word vectors model from one language;
+Then load a vector from a given word;
+and then gives the most similar words in each model given.
+
+It uses the gensim KeyedVectors model.
+
+
+* **Parameters**
+
+    
+    * **conceptnetVectors** (*gensim KeyedVectors model*) – The model load with the function loadConceptnetNumberbatch.
+    Alternatively, the model given by the funtion gensim.models.KeyedVectors.load_word2vec_format.
+
+
+    * **language** (*str*) – Language of the word.
+    example: ‘en’, ‘pt’, ‘es’, ‘fr’, ‘de’, ‘ro’, ‘it’
+
+
+    * **word** (*str*) – word to be queried.
+
+
+    * **topn** (*int*) – The number of words to be returned.
+
+
+
+* **Returns**
+
+    String with the similar words.
+
+
+
+* **Return type**
+
+    str
+
+
+### Examples
+
+```python
+>>> numberbatch = linguae.loadConceptnetNumberbatch()
+>>> s = linguae.similarConcepts(numberbatch, 'en', 'language', 20)
+>>> print(s)
+```
+
 ## Module contents
 
 ”

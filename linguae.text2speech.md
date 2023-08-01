@@ -7,6 +7,46 @@
 Module to convert text in speech
 
 
+### linguae.text2speech.text2speech.loadBark()
+Load all suno-bark models.
+
+### Examples
+
+```python
+>>> linguae.loadBark()
+```
+
+
+### linguae.text2speech.text2speech.playBark(text, voice=None)
+Generate and play the audio from the text.
+
+It uses the bark model.
+
+
+* **Parameters**
+
+    
+    * **text** (*str*) – The text that will be converted to audio.
+
+
+    * **voice** (*str*) – The voice preset that the bark model will use to generate the sound. Default = None
+    Ex: “en_speaker_0”, “en_speaker_1”, “en_speaker_2”, …, “en_speaker_9”,
+    “es_speaker_0”, “es_speaker_1”, “es_speaker_2”, …, “es_speaker_9”,
+    “pt_speaker_0”, “pt_speaker_1”, “pt_speaker_2”, …, “pt_speaker_9”,
+    “it_speaker_0”, “it_speaker_1”, “it_speaker_2”, …, “it_speaker_9”,
+    “fr_speaker_0”, “fr_speaker_1”, “fr_speaker_2”, …, “fr_speaker_9”,
+    “de_speaker_0”, “de_speaker_1”, “de_speaker_2”, …, “de_speaker_9”.
+
+
+### Examples
+
+```python
+>>> linguae.loadBark()
+>>> linguae.playBark("Language learning is great and wonderfull!!", "en_speaker_0")
+>>> linguae.playBark("Aprender idiomas é muito divertido!!", "pt_speaker_1")
+```
+
+
 ### linguae.text2speech.text2speech.tts(lang, txt)
 Convert text to speech.
 

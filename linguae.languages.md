@@ -45,6 +45,18 @@ Delete the Bert English Language model
 Delete the English GPT Language model.
 
 
+#### dialoGPT(numberOfLines=20)
+Create a chatbot using the DialoGPT-medium model.
+
+The code of the function was adapted from “[https://huggingface.co/microsoft/DialoGPT-medium](https://huggingface.co/microsoft/DialoGPT-medium)”.
+
+
+* **Parameters**
+
+    **numberOfLines** (*integer** (**default = 20**)*) – The number of questions/sentences to send to the chatbot.
+
+
+
 #### dictionary_com(word)
 Open browser and query the English dictionary.com.
 
@@ -365,11 +377,19 @@ A gensim model with the word vectors loaded.
 
 
 
+#### GPT()
+
+* **Type**
+
+    a Pipeline object from the transformers package with the GPT monolingual model loaded.
+
+
+
 #### mGPT()
 
 * **Type**
 
-    a Pipeline object from the transformers package with the Bloom model loaded.
+    a Pipeline object from the transformers package with the mGPT (multilingual GPT) model loaded.
 
 
 
@@ -387,7 +407,7 @@ list of sentences from tatoeba site.
 
 * **Type**
 
-    a Pipeline object from the transformers package with the Bloom model loaded.
+    a Pipeline object from the transformers package with the Bert multilingual model loaded.
 
 
 
@@ -395,7 +415,7 @@ list of sentences from tatoeba site.
 
 * **Type**
 
-    a Pipeline object from the transformers package with the Bloom model loaded.
+    a Pipeline object from the transformers package with the XLM-Roberta model loaded.
 
 
 
@@ -427,6 +447,22 @@ Sentence transformer model
 
 
 
+#### LLM()
+
+* **Type**
+
+    ‘langchain.llms.gpt4all.GPT4All’ large language model.
+
+
+
+#### ConceptnetNumberbatch()
+
+* **Type**
+
+    gensim KeyedVectors model with the Conceptnet numberbatch vectors loaded.
+
+
+
 #### audio(word)
 Open browser and query Forvo audios.
 
@@ -434,6 +470,30 @@ Open browser and query Forvo audios.
 * **Parameters**
 
     **word** (*str*) – word to be queried.
+
+
+
+#### chatbot(train=True, feedback=False, readOnly=False)
+Open a command line chatbot.
+
+It uses the chatterbot package under the hood.
+
+Press ctrl+c or ctrl+d to exit the function.
+
+
+* **Parameters**
+
+    
+    * **train** (*bool** (**default=True**)*) – If True, the chatbot trains with the available data.
+    If False, the chatbot doesn’t train.
+
+
+    * **feedback** (*bool** (**defaul=False**)*) – If True, the chatbot ask you if the answer is coherent.
+    If False, it doesn’t get the feedback.
+
+
+    * **readOnly** (*bool** (**default=False**)*) – If True, it doesn’t save the user’s answers.
+    If False, it saves the user’s answer in a database for future use.
 
 
 
@@ -460,6 +520,16 @@ Query Conceptnet multilingual knowledge graph.
 * **Return type**
 
     str
+
+
+
+#### conceptnetSite(word)
+Open the Conceptnet Site.
+
+
+* **Parameters**
+
+    **word** (*str*) – word to be queried.
 
 
 
@@ -529,12 +599,28 @@ Link entities from sentence to dbpedia knowledge base.
 
 
 
+#### deleteBert()
+Delete the Monolingual Bert Language model.
+
+
 #### deleteBertMultilingual()
-Delete the Bert Multilingual Language model.
+Delete the Multilingual Bert Language model.
 
 
 #### deleteBloomModel()
 Delete the Bloom Language model.
+
+
+#### deleteConceptnetNumberbatch()
+Delete the vectors of the conceptnet numberbatch
+
+
+#### deleteGPTModel()
+Delete the GPT Language model.
+
+
+#### deleteLLM()
+Delete the Large Language model.
 
 
 #### deleteMGPTModel()
@@ -583,6 +669,54 @@ Return the news’ title from emm.newsbrief.eu using RSS feeds.
 Computes sentence embeddings using of the tatoeba list of sentences.
 
 
+#### fillMaskBert(maskedSentence)
+Fill the mask tag on the masked Sentence.
+
+It uses the monolingual Bert Model.
+
+
+* **Parameters**
+
+    **maskedSentence** (*str*) – The masked sentence to be used by the language model.
+
+
+
+* **Returns**
+
+    String with the words that fill the mask and their score.
+
+
+
+* **Return type**
+
+    str
+
+
+
+#### fillMaskBertMultilingual(maskedSentence)
+Fill the mask tag on the masked Sentence.
+
+It uses the Multilingual Bert.
+
+
+* **Parameters**
+
+    **maskedSentence** (*str*) – The masked sentence to be used by the language model.
+
+
+
+* **Returns**
+
+    String with the words that fill the mask and their score.
+
+
+
+* **Return type**
+
+    str
+
+
+
 #### fillMaskXLMRoberta(maskedSentence)
 Fill the mask tag on the masked Sentence.
 
@@ -608,6 +742,8 @@ Fill the mask tag on the masked Sentence.
 #### fillMaskmBert(maskedSentence)
 Fill the mask tag on the masked Sentence.
 
+It uses the Multilingual Bert.
+
 
 * **Parameters**
 
@@ -629,6 +765,58 @@ Fill the mask tag on the masked Sentence.
 
 #### generateTextBloom(textSeed, textSize=80)
 Generate texts using the Bloom language model.
+
+
+* **Parameters**
+
+    
+    * **textSeed** (*str*) – The text to be used by the language model as a seed.
+
+
+    * **textSize** (*integer*) – The number of words to be generated.
+
+
+
+* **Returns**
+
+    String with the seed text and all text generated.
+
+
+
+* **Return type**
+
+    str
+
+
+
+#### generateTextGPT(textSeed, textSize=80)
+Generate texts using the GPT language model.
+
+
+* **Parameters**
+
+    
+    * **textSeed** (*str*) – The text to be used by the language model as a seed.
+
+
+    * **textSize** (*integer*) – The number of words to be generated.
+
+
+
+* **Returns**
+
+    String with the seed text and all text generated.
+
+
+
+* **Return type**
+
+    str
+
+
+
+#### generateTextGPTMultilingual(textSeed, textSize=80)
+Generate texts using the multilingual GPT language model.
 
 
 * **Parameters**
@@ -806,6 +994,52 @@ Open browser and query word to the informed language using Linguee dictionary.
 
 
 
+#### llmChat()
+Create a chat with the large language model.
+
+The function opens a chat with the language model in the python terminal. Type “QUIT” to end the conversation.
+
+
+#### llmDefinitions(word)
+Print the definition of the word according the language model in the language asked.
+
+
+* **Parameters**
+
+    **word** (*str*) – The word that will be defined by the language model. It can be an expression.
+
+
+
+#### llmStory(topic)
+> Print a short story written by the language model about the specified topic and in the language asked.
+
+
+* **Parameters**
+
+    **topic** (*str*) – The topic of the story that will be written by the language model.
+
+
+
+#### loadBark()
+Load all suno-bark models.
+
+
+#### loadConceptnetNumberbatch()
+Load word vectors from the Conceptnet Numberbatch.
+
+It uses the Conceptnet word embeddings and gensim KeyedVectors model.
+
+
+#### loadLLM(model_path)
+Load a large language model.
+
+
+* **Parameters**
+
+    **model_path** (*str*) – The path of the large language model.
+
+
+
 #### loadTatoebaList()
 Load the tatoeba word list.
 
@@ -840,6 +1074,28 @@ Get entities from text using spaCy model.
 
 
 
+#### num2words(number)
+This function takes a language and an integer between 0 and 999,999 and returns a string with the cardinal number spelling for that language.
+
+
+* **Parameters**
+
+    **number** (*int*) – The integer to be converted to words. Must be between 0 and 999,999.
+
+
+
+* **Returns**
+
+    **str**
+
+
+
+* **Return type**
+
+    A string with the cardinal number spelling in the languages asked.
+
+
+
 #### parse(text)
 Parse text using spaCy model.
 
@@ -859,6 +1115,26 @@ Parse text using spaCy model.
 * **Return type**
 
     str
+
+
+
+#### playBark(text, voice=None)
+Generate and play the audio from the text.
+
+
+* **Parameters**
+
+    
+    * **text** (*str*) – The text that will be converted to audio.
+
+
+    * **voice** (*str*) – The voice preset that the bark model will use to generate the sound. Default = None
+    Ex: “en_speaker_0”, “en_speaker_1”, “en_speaker_2”, …, “en_speaker_9”,
+    “es_speaker_0”, “es_speaker_1”, “es_speaker_2”, …, “es_speaker_9”,
+    “pt_speaker_0”, “pt_speaker_1”, “pt_speaker_2”, …, “pt_speaker_9”,
+    “it_speaker_0”, “it_speaker_1”, “it_speaker_2”, …, “it_speaker_9”,
+    “fr_speaker_0”, “fr_speaker_1”, “fr_speaker_2”, …, “fr_speaker_9”,
+    “de_speaker_0”, “de_speaker_1”, “de_speaker_2”, …, “de_speaker_9”.
 
 
 
@@ -889,6 +1165,32 @@ Open browser and query word to the informed language using Pons dictionary.
 
 
     * **word** (*str*) – word to be queried.
+
+
+
+#### similarConcepts(word, topn=20)
+Get similar words with Conceptnet Numberbatch word embeddings.
+
+
+* **Parameters**
+
+    
+    * **word** (*str*) – word to be queried.
+
+
+    * **topn** (*int*) – The number of words to be returned.
+
+
+
+* **Returns**
+
+    String with the similar words.
+
+
+
+* **Return type**
+
+    str
 
 
 
@@ -935,6 +1237,28 @@ Give the most similar words in each word vector model.
 * **Returns**
 
     String with the similar words and their scores.
+
+
+
+* **Return type**
+
+    str
+
+
+
+#### stem(token)
+Stem a given token.
+
+
+* **Parameters**
+
+    **token** (*str*) – The word to be used in the task.
+
+
+
+* **Returns**
+
+    String with the root of the token.
 
 
 
@@ -1071,6 +1395,24 @@ Trim the tatoeba list sentences
 
 
 
+#### tts(text)
+Convert text to speech.
+
+It uses the gTTS package under the hood.
+
+
+* **Parameters**
+
+    **text** (*str*) – Text to be convert
+
+
+
+* **Return type**
+
+    Stream of the sound generated by the converter.
+
+
+
 #### verbix(verb)
 Open browser and query the Verbix site.
 
@@ -1146,6 +1488,16 @@ English Wiktionary has the most words.
 * **Return type**
 
     str
+
+
+
+#### wikwik(word)
+Open browser and query wikwik site.
+
+
+* **Parameters**
+
+    **word** (*str*) – Word to be queried
 
 
 
@@ -1363,6 +1715,18 @@ Delete the Bert Spanish Language model
 
 #### deleteGPTSpanishModel()
 Delete the Spanish GPT Language model
+
+
+#### dialoGPT(numberOfLines=20)
+Create a chatbot using the DialoGPT-medium model.
+
+The code of the function was adapted from “[https://huggingface.co/microsoft/DialoGPT-medium](https://huggingface.co/microsoft/DialoGPT-medium)”.
+
+
+* **Parameters**
+
+    **numberOfLines** (*integer** (**default = 20**)*) – The number of questions/sentences to send to the chatbot.
+
 
 
 #### dlerae(word)
